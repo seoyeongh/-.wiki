@@ -28,10 +28,10 @@ Program counter(레지스터) :다음번에 수행할 메모리 주소<br>
 ⬇️ 컴파일러<br>
 어셈블리 언어<br>
 ⬇️ 어셈블러 :약속된 규칙에 따라 0/1로 이루어진 기계어로 바뀜<br>
-        명령어  &nbsp; (6비트) &nbsp;데이터(10비트 )<br>
-     LOAD [10]&nbsp;&nbsp;100110 &nbsp;—-<br>
-     ADD[11]&nbsp;&nbsp; 110011  &nbsp; ——<br>
-     STORE[12] &nbsp; &nbsp; 111010 &nbsp;——-<br>
+<pre>   명령어         (6비트)  데이터(10비트 )</pre>
+<pre>  LOAD [10]     100110   —-</pre>
+<pre>   ADD[11]      110011   ——</pre>
+<pre>  STORE[12]     111010   ——-</pre>
 ⬇️<br>
 기계어 RAM에 저장 <br>
      RAM : 8비트씩 저장 (16비트=2줄 , 32비트=4줄, 64비트=8줄)<br>
