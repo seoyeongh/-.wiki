@@ -12,6 +12,7 @@ Program counter(레지스터) :다음번에 수행할 메모리 주소<br>
 메모리버퍼 레지스터<br>
 ⬇️ <br>
 메모리<br>
+![IMG_0878](https://github.com/user-attachments/assets/abed2162-2b90-4d3b-92f6-c9dfc24d9c77)
 
 ### 제어장치 
 :명령어 레지스터에 있는 명령어 받아 해석, 해석된 명령을 실행할 시스템에 지시해줌
