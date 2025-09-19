@@ -6,7 +6,7 @@ Program counter(레지스터) :다음번에 수행할 메모리 주소<br>
 ⬇️<br>
 메모리 버퍼 레지스터 : 가져온 데이터/명령 일시적으로 저장<br>
 ⬇️ 명령관련데이터 전송 &nbsp;&nbsp;&nbsp; ⬇️ 연산에 사용될 데이터<br>
-명령어 레지스터  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;누산기 레지스터<br>
+명령어 레지스터  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;누산기 레지스터<br>
 :명령어 관한 데이터 저장 &nbsp;&nbsp;&nbsp; :연산의 결과/중간 값 일시적 저장 <br>
 ⬇️최종결과<br>
 메모리버퍼 레지스터<br>
